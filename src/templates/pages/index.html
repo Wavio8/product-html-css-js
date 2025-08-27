@@ -1,16 +1,195 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <title>Document</title>
-  </head>
-  <body>
-    ${require('/src/templates/components/test.html')}hello world
-    <img src="/images/wp.png" alt="" />
+    <link href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" rel="stylesheet">
+</head>
+<body>
+<header>
+    <div class="navigations-container">
+        <a href="/" class="logo"></a>
 
-    ${require('/src/templates/components/accordion.html')}hello world
+        <nav>
+            <a href="/" class="nav-item">NavItem1</a>
+            <a href="/" class="nav-item">NavItem2</a>
+            <a href="/" class="nav-item">NavItem3</a>
+        </nav>
+    </div>
+    <button class="nav__button">
+        Button
+    </button>
+</header>
+<main>
+    <section class="banner">
+        <div class="banner-container">
+            <img src="/images/banner.png" alt=""/>
+            <img src="/images/banner-design.png" alt=""/>
+            <h1>
+                Lorem ipsum, dolor sit amet consectetur
+            </h1>
+        </div>
+        <section class="splide banner__splide" aria-label="Splide Basic HTML Example">
+            <div class="splide__track">
+                <ul class="splide__list">
+                    <li class="splide__slide">
+                        <img src="/images/slider-img.png" alt=""/>
 
-  </body>
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p></li>
+                    <li class="splide__slide">
+                        <img src="/images/slider-img.png" alt=""/>
+
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p></li>
+                    <li class="splide__slide">
+                        <img src="/images/slider-img.png" alt=""/>
+
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p></li>
+                    <li class="splide__slide">
+                        <img src="/images/slider-img.png" alt=""/>
+
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p></li>
+                    <li class="splide__slide">
+                        <img src="/images/slider-img.png" alt=""/>
+
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p></li>
+                    <li class="splide__slide">
+                        <img src="/images/slider-img.png" alt=""/>
+
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p></li>
+                    <li class="splide__slide">
+                        <img src="/images/slider-img.png" alt=""/>
+
+                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p></li>
+                </ul>
+            </div>
+        </section>
+    </section>
+    <section class="blog">
+        <div class="blog-container">
+            <img src="/images/banner-design.png" class="blog__design" alt=""/>
+            <h1 class="blog__title blog__title-comments">
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+            </h1>
+            <div class="blog__comments">
+                <img src="/images/photo.png" alt=""/>
+                <p>
+                    Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laboriosam quas, aut consectetur
+                    animi  autem aliquid consequuntur suscipit exercitationem laborum cupiditate magnam eaque quae deleniti, iste nisi
+                    expedita, provident excepturi officia!
+                    Porro ab rerum omnis magnam eligendi error nobis dolore? Porro ab rerum omnis magnam eligendi error nobis dolore? Porro ab rerum omnis magnam eligendi error nobis dolore?
+                    <br>
+                    <br>
+                    <b>Jane Doe</b>
+                </p>
+            </div>
+        </div>
+        <div class="blog-faq">
+            <img src="/images/banner-design.png" class="blog__design" alt=""/>
+            <h1 class="blog__title ">
+                Lorem ipsum, dolor sit
+                adipisicing elit.
+            </h1>
+            <h4 class="blog__subtitle"> Porro ab rerum omnis magnam eligendi error nobis dolore?</h4>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <div class="accordion__titles"> <img src="/images/slider-img.png" alt=""/>
+                            <div class="accordion-title">Lorem ipsum, dolor sit amet adipisicing elit.</div></div>
+
+                        <div class="accordion-icon"></div>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>Laboriosam quas, aut consectetur animi autem aliquid consequuntur suscipit exercitationem laborum cupiditate magnam eaque quae delenit</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <div class="accordion__titles"> <img src="/images/slider-img.png" alt=""/>
+                            <div class="accordion-title">Lorem ipsum, dolor sit amet adipisicing elit.</div></div>
+
+                        <div class="accordion-icon"></div>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>Laboriosam quas, aut consectetur animi autem aliquid consequuntur suscipit exercitationem laborum cupiditate magnam eaque quae delenit</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        <div class="accordion__titles"> <img src="/images/slider-img.png" alt=""/>
+                            <div class="accordion-title">Lorem ipsum, dolor sit amet adipisicing elit.</div></div>
+
+                        <div class="accordion-icon"></div>
+                    </div>
+                    <div class="accordion-content">
+                        <div class="accordion-content-inner">
+                            <p>Laboriosam quas, aut consectetur animi autem aliquid consequuntur suscipit exercitationem laborum cupiditate magnam eaque quae delenit</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+    </section>
+
+
+</main>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        var splide = new Splide('.splide', {
+            type: 'loop',
+            perPage: 3,
+            perMove: 1,
+            gap: '40px',
+            breakpoints: {
+                768: { perPage: 1}
+
+            },
+        });
+        splide.mount();
+    });
+
+</script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const accordionItems = document.querySelectorAll('.accordion-item');
+
+        accordionItems.forEach(item => {
+            const header = item.querySelector('.accordion-header');
+            const content = item.querySelector('.accordion-content');
+
+            header.addEventListener('click', function() {
+                accordionItems.forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.classList.remove('active');
+                        const otherContent = otherItem.querySelector('.accordion-content');
+                        otherContent.style.maxHeight = null;
+                    }
+                });
+
+                item.classList.toggle('active');
+
+                if (item.classList.contains('active')) {
+
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                } else {
+
+                    content.style.maxHeight = null;
+                }
+            });
+        });
+    });
+</script>
+</body>
 </html>
